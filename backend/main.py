@@ -1,4 +1,4 @@
-import database
+import backend.database as database
 
 db = database.Database()
 input_username = input("Enter your username: ")
