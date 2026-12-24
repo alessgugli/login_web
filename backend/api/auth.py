@@ -1,6 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from backend import database
+import database
 
 app = FastAPI()
 origins = ["http://localhost:5173"]

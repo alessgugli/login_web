@@ -2,7 +2,7 @@ import sqlite3
 
 class Database:
     def __init__(self):
-        self.connection = sqlite3.connect('users.db')
+        self.connection = sqlite3.connect('users.db', check_same_thread=False)
         self.cursor = self.connection.cursor()
 
     # Check if the username exists in the database
